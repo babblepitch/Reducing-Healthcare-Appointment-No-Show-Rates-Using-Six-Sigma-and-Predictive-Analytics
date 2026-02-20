@@ -84,6 +84,15 @@ To sustain improvements:
 This project demonstrates how integrating Six Sigma methodology with predictive analytics enables measurable operational improvements in healthcare systems.
 The primary value lies in combining validated statistical modeling with implementable process redesign and economic simulation.
 
+## Scenario Simulation
+![Scenario Comparison](images/scenario_comparison.png)
+
+## Feature Impact (Odds Ratios)
+![Odds Ratio Chart](images/odds_ratio_bar.png)
+
+## Model ROC Curve
+![ROC Curve](images/roc_curve.png)
+
 Tools Used
 •	Python
 •	Pandas
